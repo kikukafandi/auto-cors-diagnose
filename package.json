@@ -1,0 +1,33 @@
+{
+  "name": "auto-cors-diagnose",
+  "version": "0.1.0",
+  "description": "Automatic CORS issue analyzer with clear explanations and actionable solutions. ",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "auto-cors-diagnose": "bin/auto-cors-diagnose"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest"
+  },
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "keywords": [
+    "cors",
+    "diagnostic",
+    "debug",
+    "cli",
+    "tooling",
+    "developer-tools"
+  ],
+  "author": "Kikuk Afandi",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.13"
+  }
+}
