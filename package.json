@@ -1,6 +1,6 @@
 {
   "name": "auto-cors-diagnose",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Automatic CORS issue analyzer with clear explanations and actionable solutions. ",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -29,5 +29,9 @@
     "@types/node": "^24.10.1",
     "typescript": "^5.9.3",
     "vitest": "^4.0.13"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kikukafandi/auto-cors-diagnose.git"
   }
 }
